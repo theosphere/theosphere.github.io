@@ -1,0 +1,6 @@
+#nick = pickpocket
+#url  = https://theosphere.github.io/twtxt.txt
+#description = lil self hosted
+
+
+2025-08-15T07:12:16Z  "hello. new here"
